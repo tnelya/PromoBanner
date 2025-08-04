@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+.promo {
+  background: #ff4d4d;
+  color: white;
+  text-align: center;
+  padding: 5rem 1rem;
+}
